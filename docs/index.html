@@ -103,7 +103,7 @@ body.broadcast-console main.retro-app > #presets-screen.active,body.broadcast-co
 .ux-hidden{display: none !important;}
 #welcome-splash-v2.ux-splash{position: fixed !important; inset: 0px !important; z-index: 2147483000 !important; display: flex !important; align-items: center !important; justify-content: center !important; flex-direction: column !important; background: radial-gradient(at 45% 25%, rgb(220, 201, 187), rgb(183, 160, 146) 60%, rgb(156, 129, 112)) !important; color: rgb(61, 52, 45) !important; padding: 30px !important; gap: 0px !important; opacity: 1 !important; visibility: visible !important; transition: opacity 0.35s, visibility 0.35s !important;}
 #welcome-splash-v2.ux-splash.ux-dismissed{opacity: 0 !important; visibility: hidden !important; pointer-events: none !important;}
-.ux-splash-video{position: absolute; top: 0px; left: 50%; height: 100dvh; width: calc(100dvh * 16 / 9); max-width: none; transform: translateX(-50%); object-fit: fill; background: rgb(0, 0, 0); pointer-events: none;}
+.ux-splash-video{position: absolute; inset: 0; width: 100%; height: 100%; max-width: none; object-fit: contain; object-position: center; background: rgb(0, 0, 0); pointer-events: none;}
 .ux-splash-sound{position: absolute; left: 50%; bottom: max(48px, env(safe-area-inset-bottom)); z-index: 2; transform: translateX(-50%); padding: 12px 26px; border: 1px solid rgba(255, 255, 255, 0.55); border-radius: 26px; background: rgba(0, 0, 0, 0.42); color: rgb(255, 255, 255); font: 700 12px Arial; letter-spacing: 3px; white-space: nowrap; pointer-events: none; animation: ux-splash-pulse 1.6s ease-in-out infinite;}
 @keyframes ux-splash-pulse{50%{opacity: 0.45;}}
 @media (prefers-reduced-motion: reduce){.ux-splash-sound{animation: none;}}
